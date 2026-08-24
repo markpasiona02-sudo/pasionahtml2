@@ -1,0 +1,900 @@
+/* =====================================================
+   CREATIVE INTRODUCTION PAGE
+===================================================== */
+
+.creative-hero {
+    min-height: 680px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    padding: 80px 8%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 50px;
+
+    background:
+        radial-gradient(
+            circle at 80% 50%,
+            #ffcfaa 0%,
+            #fff1e6 35%,
+            #fffaf7 70%
+        );
+}
+
+
+/* =========================
+   HERO CONTENT
+========================= */
+
+.hero-content {
+    max-width: 650px;
+
+    position: relative;
+
+    z-index: 5;
+}
+
+
+.welcome-badge {
+    display: inline-block;
+
+    background: #222;
+
+    color: white;
+
+    padding: 9px 16px;
+
+    border-radius: 30px;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 20px;
+
+    box-shadow:
+        0 8px 20px rgba(0,0,0,0.15);
+}
+
+
+.hero-content .small-title {
+    margin-bottom: 5px;
+}
+
+
+.hero-content h1 {
+    font-size: clamp(60px, 8vw, 105px);
+
+    line-height: .85;
+
+    letter-spacing: -5px;
+
+    margin: 10px 0 25px;
+
+    font-weight: 900;
+
+    color: #222;
+}
+
+
+.hero-content h1 span {
+    display: block;
+
+    color: #ff5722;
+
+    text-shadow:
+        4px 4px 0 #ffd0b5;
+}
+
+
+.hero-content h2 {
+    font-size: 27px;
+
+    line-height: 1.2;
+
+    margin-bottom: 18px;
+
+    color: #333;
+}
+
+
+.hero-content h2 span {
+    color: #ff5722;
+}
+
+
+.hero-description {
+    max-width: 560px;
+
+    color: #666;
+
+    font-size: 17px;
+
+    line-height: 1.7;
+
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   HERO BUTTONS
+========================= */
+
+.hero-buttons {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-bottom: 40px;
+}
+
+
+.main-button {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    background: #ff5722;
+
+    color: white;
+
+    text-decoration: none;
+
+    padding: 15px 23px;
+
+    border-radius: 12px;
+
+    font-weight: bold;
+
+    box-shadow:
+        0 10px 25px rgba(255,87,34,.25);
+
+    transition: .25s;
+}
+
+
+.main-button span {
+    font-size: 22px;
+
+    transition: .25s;
+}
+
+
+.main-button:hover {
+    transform: translateY(-4px);
+
+    background: #e64a19;
+
+    box-shadow:
+        0 15px 30px rgba(255,87,34,.3);
+}
+
+
+.main-button:hover span {
+    transform: translateX(5px);
+}
+
+
+.secondary-button {
+    display: inline-block;
+
+    color: #333;
+
+    text-decoration: none;
+
+    border: 2px solid #ddd;
+
+    padding: 13px 22px;
+
+    border-radius: 12px;
+
+    font-weight: bold;
+
+    background: rgba(255,255,255,.7);
+
+    transition: .25s;
+}
+
+
+.secondary-button:hover {
+    border-color: #ff5722;
+
+    color: #ff5722;
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   QUICK INFO
+========================= */
+
+.quick-info {
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+}
+
+
+.quick-item {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 4px;
+}
+
+
+.quick-item strong {
+    font-size: 18px;
+
+    color: #222;
+}
+
+
+.quick-item span {
+    color: #888;
+
+    font-size: 12px;
+}
+
+
+.quick-line {
+    width: 1px;
+
+    height: 35px;
+
+    background: #ddd;
+}
+
+
+/* =========================
+   HERO VISUAL
+========================= */
+
+.hero-visual {
+    width: 450px;
+
+    height: 500px;
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    z-index: 3;
+}
+
+
+.food-circle {
+    width: 390px;
+
+    height: 390px;
+
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            145deg,
+            #ff7043,
+            #ff5722
+        );
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    position: relative;
+
+    box-shadow:
+        0 30px 60px rgba(255,87,34,.3);
+
+    animation: floatingFood 4s ease-in-out infinite;
+}
+
+
+.food-circle::before {
+    content: "";
+
+    position: absolute;
+
+    width: 430px;
+
+    height: 430px;
+
+    border: 2px dashed rgba(255,87,34,.35);
+
+    border-radius: 50%;
+
+    animation: rotateCircle 20s linear infinite;
+}
+
+
+.food-circle img {
+    width: 270px;
+
+    height: 270px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    border: 8px solid white;
+
+    box-shadow:
+        0 15px 30px rgba(0,0,0,.2);
+
+    position: relative;
+
+    z-index: 2;
+}
+
+
+.circle-label {
+    position: absolute;
+
+    top: 25px;
+
+    right: -20px;
+
+    background: white;
+
+    color: #222;
+
+    padding: 10px 15px;
+
+    border-radius: 30px;
+
+    font-weight: bold;
+
+    font-size: 12px;
+
+    box-shadow:
+        0 8px 20px rgba(0,0,0,.12);
+
+    z-index: 5;
+}
+
+
+.circle-label span {
+    font-size: 18px;
+
+    margin-right: 5px;
+}
+
+
+/* =========================
+   FLOATING FOOD
+========================= */
+
+.food-bubble {
+    position: absolute;
+
+    width: 65px;
+
+    height: 65px;
+
+    border-radius: 50%;
+
+    background: white;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 32px;
+
+    box-shadow:
+        0 12px 25px rgba(0,0,0,.12);
+
+    z-index: 10;
+
+    animation: floatingFood 3s ease-in-out infinite;
+}
+
+
+.bubble-one {
+    top: 35px;
+
+    left: 10px;
+
+    animation-delay: .2s;
+}
+
+
+.bubble-two {
+    top: 130px;
+
+    right: -15px;
+
+    animation-delay: .8s;
+}
+
+
+.bubble-three {
+    bottom: 65px;
+
+    left: 10px;
+
+    animation-delay: 1.2s;
+}
+
+
+.bubble-four {
+    bottom: 15px;
+
+    right: 30px;
+
+    animation-delay: 1.8s;
+}
+
+
+/* =========================
+   DECORATIVE CIRCLES
+========================= */
+
+.floating-circle {
+    position: absolute;
+
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+
+.circle-one {
+    width: 120px;
+
+    height: 120px;
+
+    background: #ffd1ba;
+
+    top: -50px;
+
+    left: 42%;
+
+    opacity: .6;
+}
+
+
+.circle-two {
+    width: 35px;
+
+    height: 35px;
+
+    background: #ff5722;
+
+    top: 100px;
+
+    left: 52%;
+
+    opacity: .7;
+}
+
+
+.circle-three {
+    width: 80px;
+
+    height: 80px;
+
+    background: #ffe0d2;
+
+    bottom: 40px;
+
+    left: 45%;
+
+    opacity: .8;
+}
+
+
+/* =========================
+   FAVORITES
+========================= */
+
+.favorites {
+    padding: 80px 8%;
+
+    background: white;
+}
+
+
+.favorite-title {
+    text-align: center;
+
+    margin-bottom: 40px;
+}
+
+
+.favorite-title h2 {
+    font-size: 38px;
+
+    margin-top: 8px;
+}
+
+
+.favorite-grid {
+    max-width: 1200px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+
+.favorite-card {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 22px;
+
+    border-radius: 15px;
+
+    background: #fff8f4;
+
+    border: 1px solid #f5e5dc;
+
+    transition: .25s;
+}
+
+
+.favorite-card:hover {
+    transform: translateY(-6px);
+
+    border-color: #ffb08f;
+
+    box-shadow:
+        0 12px 25px rgba(255,87,34,.12);
+}
+
+
+.favorite-icon {
+    min-width: 58px;
+
+    height: 58px;
+
+    border-radius: 50%;
+
+    background: white;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 30px;
+
+    box-shadow:
+        0 5px 15px rgba(0,0,0,.08);
+}
+
+
+.favorite-card h3 {
+    margin-bottom: 5px;
+
+    font-size: 17px;
+}
+
+
+.favorite-card p {
+    color: #888;
+
+    font-size: 12px;
+
+    line-height: 1.4;
+}
+
+
+/* =========================
+   HOME CTA
+========================= */
+
+.home-cta {
+    padding: 90px 20px;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff5722,
+            #ff7043
+        );
+
+    color: white;
+}
+
+
+.home-cta .small-title {
+    color: white;
+}
+
+
+.home-cta h2 {
+    font-size: clamp(35px, 5vw, 55px);
+
+    margin: 10px 0 15px;
+}
+
+
+.home-cta h2 span {
+    color: #ffe0d2;
+}
+
+
+.home-cta p:not(.small-title) {
+    margin-bottom: 25px;
+
+    color: #fff3ec;
+}
+
+
+.home-cta .main-button {
+    background: white;
+
+    color: #ff5722;
+
+    box-shadow: none;
+}
+
+
+.home-cta .main-button:hover {
+    background: #fff3ec;
+}
+
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes floatingFood {
+
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+
+}
+
+
+@keyframes rotateCircle {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1000px) {
+
+    .creative-hero {
+        padding: 70px 6%;
+    }
+
+    .hero-visual {
+        width: 380px;
+    }
+
+    .food-circle {
+        width: 330px;
+        height: 330px;
+    }
+
+    .food-circle img {
+        width: 230px;
+        height: 230px;
+    }
+
+    .favorite-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 750px) {
+
+    .creative-hero {
+        flex-direction: column;
+
+        text-align: center;
+
+        padding-top: 60px;
+
+        min-height: auto;
+    }
+
+
+    .hero-content {
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: center;
+    }
+
+
+    .hero-content h1 {
+        font-size: 65px;
+
+        letter-spacing: -3px;
+    }
+
+
+    .hero-description {
+        max-width: 500px;
+    }
+
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+
+    .quick-info {
+        justify-content: center;
+    }
+
+
+    .hero-visual {
+        height: 430px;
+
+        width: 100%;
+    }
+
+
+    .food-circle {
+        width: 300px;
+
+        height: 300px;
+    }
+
+
+    .food-circle img {
+        width: 210px;
+
+        height: 210px;
+    }
+
+
+    .circle-label {
+        right: 0;
+    }
+
+}
+
+
+@media (max-width: 550px) {
+
+    .hero-content h1 {
+        font-size: 52px;
+    }
+
+
+    .hero-content h2 {
+        font-size: 23px;
+    }
+
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+
+    .hero-buttons {
+        flex-direction: column;
+
+        width: 100%;
+    }
+
+
+    .main-button,
+    .secondary-button {
+        width: 100%;
+
+        justify-content: center;
+
+        text-align: center;
+    }
+
+
+    .quick-info {
+        gap: 12px;
+    }
+
+
+    .quick-line {
+        height: 25px;
+    }
+
+
+    .quick-item strong {
+        font-size: 14px;
+    }
+
+
+    .quick-item span {
+        font-size: 10px;
+    }
+
+
+    .food-circle {
+        width: 260px;
+
+        height: 260px;
+    }
+
+
+    .food-circle img {
+        width: 180px;
+
+        height: 180px;
+    }
+
+
+    .food-bubble {
+        width: 52px;
+
+        height: 52px;
+
+        font-size: 25px;
+    }
+
+
+    .favorite-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .favorite-title h2 {
+        font-size: 30px;
+    }
+
+}

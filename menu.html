@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Crave Stop - Menu</title>
+
+    <link rel="stylesheet" href="menu.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <!-- <header class="header">
+
+        <div class="logo">
+
+            <img
+                src="ChatGPT Image Aug 22, 2026, 08_38_49 PM.png"
+                alt="The Crave Stop Logo"
+            >
+
+            <span>THE CRAVE STOP</span>
+
+        </div> -->
+
+        <nav>
+
+            <a href="introduction.html">
+                Home
+            </a>
+
+            <a href="menu.html" class="active-link">
+                Menu
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+        </nav>
+
+        <button
+            class="cart-button"
+            onclick="openCart()"
+        >
+            🛒 Cart
+            <span id="cart-count">0</span>
+        </button>
+
+    </header>
+
+
+    <!-- =========================
+         CREATIVE MENU HERO
+    ========================= -->
+
+    <section class="menu-hero">
+
+        <div class="menu-hero-content">
+
+            <div class="menu-badge">
+                🔥 FRESH • HOT • DELICIOUS
+            </div>
+
+            <p class="small-title">
+                THE CRAVE STOP
+            </p>
+
+            <h1>
+                PICK YOUR
+                <span>CRAVING.</span>
+            </h1>
+
+            <p>
+                Burgers, pizza, crispy chicken and refreshing
+                drinks — all your favorites in one place.
+            </p>
+
+            <a
+                href="#menu"
+                class="menu-hero-button"
+            >
+                Start Ordering ↓
+            </a>
+
+        </div>
+
+
+        <!-- Floating food -->
+
+        <div class="menu-visual">
+
+            <div class="menu-orange-circle">
+
+                <span class="menu-food-emoji">
+                    🍔
+                </span>
+
+            </div>
+
+            <div class="menu-floating-food menu-food-one">
+                🍕
+            </div>
+
+            <div class="menu-floating-food menu-food-two">
+                🍟
+            </div>
+
+            <div class="menu-floating-food menu-food-three">
+                🥤
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         MENU
+    ========================= -->
+
+    <main id="menu">
+
+        <div class="menu-header">
+
+            <div>
+
+                <p class="small-title">
+                    OUR MENU
+                </p>
+
+                <h2>
+                    Choose Your Favorite
+                </h2>
+
+                <p class="menu-subtitle">
+                    Find something delicious for every craving.
+                </p>
+
+            </div>
+
+
+            <div class="search-wrapper">
+
+                <span>
+                    🔎
+                </span>
+
+                <input
+                    type="text"
+                    id="search"
+                    placeholder="Search food..."
+                    onkeyup="searchFood()"
+                >
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             CATEGORIES
+        ========================= -->
+
+        <div class="categories">
+
+            <button
+                class="category active"
+                onclick="filterFood('all', this)"
+            >
+                🍽️ All
+            </button>
+
+            <button
+                class="category"
+                onclick="filterFood('burger', this)"
+            >
+                🍔 Burgers
+            </button>
+
+            <button
+                class="category"
+                onclick="filterFood('pizza', this)"
+            >
+                🍕 Pizza
+            </button>
+
+            <button
+                class="category"
+                onclick="filterFood('chicken', this)"
+            >
+                🍗 Chicken
+            </button>
+
+            <button
+                class="category"
+                onclick="filterFood('drinks', this)"
+            >
+                🥤 Drinks
+            </button>
+
+        </div>
+
+
+        <!-- =========================
+             FOOD GRID
+        ========================= -->
+
+        <div
+            class="food-grid"
+            id="food-grid"
+        >
+
+            <!-- BURGER -->
+
+            <div
+                class="food-card"
+                data-category="burger"
+                data-name="Cheese Burger"
+            >
+
+                <div class="food-picture burger">
+
+                    <span class="popular-tag">
+                        ⭐ POPULAR
+                    </span>
+
+                    <img
+                        src="buerger.webp"
+                        alt="Cheese Burger"
+                    >
+
+                </div>
+
+
+                <div class="food-info">
+
+                    <span class="food-category">
+                        BURGER
+                    </span>
+
+                    <h3>
+                        Cheese Burger
+                    </h3>
+
+                    <p>
+                        Juicy beef burger with melted cheese.
+                    </p>
+
+                    <div class="food-bottom">
+
+                        <strong>
+                            ₱120
+                        </strong>
+
+                        <button
+                            onclick="addToCart('Cheese Burger', 120)"
+                        >
+                            + Add
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PIZZA -->
+
+            <div
+                class="food-card"
+                data-category="pizza"
+                data-name="Pepperoni Pizza"
+            >
+
+                <div class="food-picture pizza">
+
+                    <span class="popular-tag">
+                        🔥 HOT
+                    </span>
+
+                    <img
+                        src="pizza.webp"
+                        alt="Pepperoni Pizza"
+                    >
+
+                </div>
+
+
+                <div class="food-info">
+
+                    <span class="food-category">
+                        PIZZA
+                    </span>
+
+                    <h3>
+                        Pepperoni Pizza
+                    </h3>
+
+                    <p>
+                        Cheesy pizza topped with delicious pepperoni.
+                    </p>
+
+                    <div class="food-bottom">
+
+                        <strong>
+                            ₱250
+                        </strong>
+
+                        <button
+                            onclick="addToCart('Pepperoni Pizza', 250)"
+                        >
+                            + Add
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CHICKEN -->
+
+            <div
+                class="food-card"
+                data-category="chicken"
+                data-name="Crispy Chicken"
+            >
+
+                <div class="food-picture chicken">
+
+                    <span class="popular-tag">
+                        ⭐ FAVORITE
+                    </span>
+
+                    <img
+                        src="manok.webp"
+                        alt="Crispy Chicken"
+                    >
+
+                </div>
+
+
+                <div class="food-info">
+
+                    <span class="food-category">
+                        CHICKEN
+                    </span>
+
+                    <h3>
+                        Crispy Chicken
+                    </h3>
+
+                    <p>
+                        Crispy and flavorful fried chicken.
+                    </p>
+
+                    <div class="food-bottom">
+
+                        <strong>
+                            ₱150
+                        </strong>
+
+                        <button
+                            onclick="addToCart('Crispy Chicken', 150)"
+                        >
+                            + Add
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- BACON BURGER -->
+
+            <div
+                class="food-card"
+                data-category="burger"
+                data-name="Bacon Burger"
+            >
+
+                <div class="food-picture bacon">
+
+                    <img
+                        src="bacon.webp"
+                        alt="Bacon Burger"
+                    >
+
+                </div>
+
+
+                <div class="food-info">
+
+                    <span class="food-category">
+                        BURGER
+                    </span>
+
+                    <h3>
+                        Bacon Burger
+                    </h3>
+
+                    <p>
+                        Beef burger topped with crispy bacon.
+                    </p>
+
+                    <div class="food-bottom">
+
+                        <strong>
+                            ₱160
+                        </strong>
+
+                        <button
+                            onclick="addToCart('Bacon Burger', 160)"
+                        >
+                            + Add
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CHEESE PIZZA -->
+
+            <div
+                class="food-card"
+                data-category="pizza"
+                data-name="Cheese Pizza"
+            >
+
+                <div class="food-picture cheese">
+
+                    <img
+                        src="cheese poizaaa.webp"
+                        alt="Cheese Pizza"
+                    >
+
+                </div>
+
+
+                <div class="food-info">
+
+                    <span class="food-category">
+                        PIZZA
+                    </span>
+
+                    <h3>
+                        Cheese Pizza
+                    </h3>
+
+                    <p>
+                        Classic pizza loaded with melted cheese.
+                    </p>
+
+                    <div class="food-bottom">
+
+                        <strong>
+                            ₱220
+                        </strong>
+
+                        <button
+                            onclick="addToCart('Cheese Pizza', 220)"
+                        >
+                            + Add
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- WINGS -->
+
+            <div
+                class="food-card"
+                data-category="chicken"
+                data-name="Chicken Wings"
+            >
+
+                <div class="food-picture wings">
+
+                    <span class="popular-tag">
+                        🔥 BEST SELLER
+                    </span>
+
+                    <img
+                        src="wings.jpg"
+                        alt="Chicken Wings"
+                    >
+
+                </div>
+
+
+                <div class="food-info">
+
+                    <span class="food-category">
+                        CHICKEN
+                    </span>
+
+                    <h3>
+                        Chicken Wings
+                    </h3>
+
+                    <p>
+                        Crispy chicken wings served with sauce.
+                    </p>
+
+                    <div class="food-bottom">
+
+                        <strong>
+                            ₱180
+                        </strong>
+
+                        <button
+                            onclick="addToCart('Chicken Wings', 180)"
+                        >
+                            + Add
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- COLA -->
+
+            <div
+                class="food-card"
+                data-category="drinks"
+                data-name="Iced Cola"
+            >
+
+                <div class="food-picture drink">
+
+                    <img
+                        src="cola.webp"
+                        alt="Iced Cola"
+                    >
+
+                </div>
+
+
+                <div class="food-info">
+
+                    <span class="food-category">
+                        DRINK
+                    </span>
+
+                    <h3>
+                        Iced Cola
+                    </h3>
+
+                    <p>
+                        Refreshing and ice-cold cola drink.
+                    </p>
+
+                    <div class="food-bottom">
+
+                        <strong>
+                            ₱50
+                        </strong>
+
+                        <button
+                            onclick="addToCart('Iced Cola', 50)"
+                        >
+                            + Add
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- MILKSHAKE -->
+
+            <div
+                class="food-card"
+                data-category="drinks"
+                data-name="Milkshake"
+            >
+
+                <div class="food-picture shake">
+
+                    <img
+                        src="shake.jpg"
+                        alt="Milkshake"
+                    >
+
+                </div>
+
+
+                <div class="food-info">
+
+                    <span class="food-category">
+                        DRINK
+                    </span>
+
+                    <h3>
+                        Milkshake
+                    </h3>
+
+                    <p>
+                        Sweet and creamy chocolate milkshake.
+                    </p>
+
+                    <div class="food-bottom">
+
+                        <strong>
+                            ₱90
+                        </strong>
+
+                        <button
+                            onclick="addToCart('Milkshake', 90)"
+                        >
+                            + Add
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
